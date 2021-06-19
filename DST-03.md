@@ -2,5 +2,5 @@ Documento que especifica el diagrama conceptual que muestra los componentes de l
 
 Redactores del documento:
 
-*** Alan Adair Morgado Morales**
-*** Christian Felipe de Jesus Avila Valdes**
+* **Alan Adair Morgado Morales**
+* **Christian Felipe de Jesus Avila Valdes**
