@@ -7,3 +7,5 @@ Los participantes (estudiantes) encargados del diseño y desarrollo son:
 * Alan Adair Morgado Morales
 * Christian Felipe De Jesus Avila Valdes
 
+En esta Wiki podrá encontrar toda la documentación para el diseño y desarrollo del proyecto.
+
