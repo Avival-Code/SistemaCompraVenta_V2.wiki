@@ -1,0 +1,1 @@
+Dado el temor de perjudicar el repositorio actual del proyecto final, decidimos anexar la liga del repositorio del servidor en la siguiente página del wiki. Liga al repositorio del servidor: https://github.com/AlanMorgaMora98/ServidorSistemaCompraVenta
